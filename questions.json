@@ -1,0 +1,308 @@
+{
+  "heading": "G6_HCF by Ladder Method",
+  "topics": [
+    {
+      "heading": "HCF by Ladder Method",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Arjun and Simran find the prime factorization of 15 and 28.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Only Arjun" },
+      { "text": "Only Simran" },
+      { "text": "Both are correct" },
+      { "text": "Both are wrong" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Complete the ladder method for 20."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "_", "values": ["20"] },
+    { "divisor": "_", "values": ["_"] },
+    { "divisor": "5", "values": ["5"] },
+    { "divisor": null, "values": ["1"] }
+  ],
+
+  "Prime factorization": ["20 =","_","_","_"],
+  
+  "answer": ["2","2","10","2","2","5"],
+  "primeidx": [3,4,5]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the ladder method for 27."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "_", "values": ["27"] },
+    { "divisor": "_", "values": ["_"] },
+    { "divisor": "3", "values": ["_"] },
+    { "divisor": null, "values": ["1"] }
+  ],
+
+  "Prime factorization": ["27 =","_","_","_"],
+  "answer": ["3","3","9","3","3","3","3"],
+  "primeidx": [4,5,6]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Kunal finds the HCF of 24 and 36.<br>He says HCF = 2 × 3 = 6.<br>What mistake did Kunal make?"
+    ],
+    "options": [
+      { "text": "Used a non-prime number" },
+      { "text": "Stopped the ladder too early" },
+      { "text": "Divided incorrectly" },
+      { "text": "No mistake" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Pooja finds the HCF of 18 and 45.<br>She says HCF = 3 × 5 = 15.<br>What mistake did she make?"
+    ],
+    "options": [
+      { "text": "Used a composite number" },
+      { "text": "Divided by a prime not dividing both numbers" },
+      { "text": "Stopped early" },
+      { "text": "No mistake" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Complete the ladder and find the HCF of 14 and 28."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "2", "values": ["14","28"] },
+    { "divisor": "7", "values": ["_","14"] },
+    { "divisor": null, "values": ["1","_"] }
+  ],
+  "lcm": "_",
+  "answer": ["7","2","14"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Complete the ladder and find the HCF of 21 and 35."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "_", "values": ["21","35"] },
+    { "divisor": null, "values": ["3","_"] }
+  ],
+  "lcm": "_",
+  "answer": ["7","5","7"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Complete the ladder and find the HCF of 12, 18, and 30."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "2", "values": ["12","18","30"] },
+    { "divisor": "_", "values": ["_","9","15"] },
+    { "divisor": null, "values": ["2","_","5"] }
+  ],
+  "lcm": "_",
+  "answer": ["3","6","3","6"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Complete the ladder and find the HCF of 16, 24, and 40."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "2", "values": ["16","24","40"] },
+    { "divisor": "2", "values": ["8","12","20"] },
+    { "divisor": "_", "values": ["_","6","_"] },
+    { "divisor": null, "values": ["2","3","5"] }
+  ],
+  "lcm": "_",
+  "answer": ["2","4","10","8"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The HCF of 32 and 52 multiplied by the HCF of 36 and 54 is"
+    ],
+    "options": [
+      { "text": "72" },
+      { "text": "56" },
+      { "text": "36" },
+      { "text": "80" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The HCF of two different numbers is 8, and both are less than 20. Which pair could they be?"
+    ],
+    "options": [
+      { "text": "16 and 8" },
+      { "text": "12 and 8" },
+      { "text": "19 and 8" },
+      { "text": "20 and 16" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Write the missing values in the given ladder and find the HCF of numbers given."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "2", "values": ["_","60","_"] },
+    { "divisor": "2", "values": ["24","30","36"] },
+    { "divisor": "_", "values": ["12","15","_"] },
+    { "divisor": null, "values": ["4","5","6"] }
+  ],
+  "lcm": "_",
+  "answer": ["48","72","3","18","12"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Write the missing values in the given ladder and find the HCF of numbers given."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "2", "values": ["64","80","96"] },
+    { "divisor": "2", "values": ["32","_","48"] },
+    { "divisor": "2", "values": ["16","_","24"] },
+    { "divisor": "2", "values": ["8","_","12"] },
+    { "divisor": null, "values": ["4","_","6"] }
+  ],
+  "lcm": "_",
+  "answer": ["40","20","10","5","16"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Write the missing values in the given ladder."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "2", "values": ["48","60","72"] },
+    { "divisor": "2", "values": ["24","_","36"] },
+    { "divisor": "_", "values": ["12","_","18"] },
+    { "divisor": null, "values": ["4","_","6"] }
+  ],
+  "answer": ["30","3","15","5"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Write the missing values in the given ladder."
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "2", "values": ["72","96","120"] },
+    { "divisor": "_", "values": ["36","_","60"] },
+    { "divisor": "3", "values": ["18","_","30"] },
+    { "divisor": "2", "values": ["6","_","10"] },
+    { "divisor": null, "values": ["3","_","_"] }
+  ],
+  "answer": ["2","48","24","8","4","5"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "GCF of 56 and 84 is ___ ?"
+    ],
+    "options": [
+      { "text": "14" },
+      { "text": "28" },
+      { "text": "42" },
+      { "text": "7" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "What is the HCF of 84, 126 and 210?"
+    ],
+    "options": [
+      { "text": "7" },
+      { "text": "14" },
+      { "text": "21" },
+      { "text": "42" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Find the HCF of 72, 108 and 180."
+    ],
+    "options": [
+      { "text": "36" },
+      { "text": "24" },
+      { "text": "18" },
+      { "text": "12" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Find the HCF of 30, 45 and 75."
+    ],
+    "options": [
+      { "text": "5" },
+      { "text": "10" },
+      { "text": "15" },
+      { "text": "25" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "What is the HCF of 48, 64 and 80?"
+    ],
+    "options": [
+      { "text": "4" },
+      { "text": "8" },
+      { "text": "12" },
+      { "text": "16" }
+    ],
+    "answer": 3
+  }
+]
+
+
+
+
+    }
+  ]
+}
